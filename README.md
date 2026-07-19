@@ -64,8 +64,15 @@ game-website/
     |-- lib/
       |--- utils.ts
     |-- app.tsx
+    |-- apple-icon_.png
+    |-- favicon_.ico
+    |-- favicon-96x96.png
+    |-- favicon.svg
+    |-- icon1_.png
+    |-- icon2_.png
     |-- index.css
     |-- main.tsx
+    |-- site.webmanifest
     |-- vite-env.d.ts
   |- .gitignore
   |- .prettierrc
@@ -73,6 +80,7 @@ game-website/
   |- eslint.config.js
   |- index.html
   |- netlify.toml
+  |- package-lock.json
   |- package.json
   |- postcss.config.mjs
   |- tsconfig.app.json
